@@ -1,0 +1,132 @@
+{
+  "versao": 1,
+  "memorias": [
+    {
+      "id": "m01",
+      "texto": "O usuário prefere café sem açúcar pela manhã antes de programar",
+      "tags": [
+        "cafe",
+        "rotina"
+      ],
+      "importancia": 0.9,
+      "criado_dia": 90,
+      "ultimo_acesso_dia": 98,
+      "acessos": 5,
+      "arquivada": false
+    },
+    {
+      "id": "m02",
+      "texto": "O usuário prefere café sem açúcar de manhã cedo antes de programar",
+      "tags": [
+        "cafe",
+        "manha"
+      ],
+      "importancia": 0.75,
+      "criado_dia": 92,
+      "ultimo_acesso_dia": 97,
+      "acessos": 3,
+      "arquivada": false
+    },
+    {
+      "id": "m03",
+      "texto": "Aniversário da mãe do usuário é em 14 de março",
+      "tags": [
+        "aniversario",
+        "familia"
+      ],
+      "importancia": 0.95,
+      "criado_dia": 10,
+      "ultimo_acesso_dia": 99,
+      "acessos": 12,
+      "arquivada": false
+    },
+    {
+      "id": "m04",
+      "texto": "Projeto ARA publica agentes locais em lotes na madrugada",
+      "tags": [
+        "ara",
+        "projeto"
+      ],
+      "importancia": 0.85,
+      "criado_dia": 80,
+      "ultimo_acesso_dia": 99,
+      "acessos": 9,
+      "arquivada": false
+    },
+    {
+      "id": "m05",
+      "texto": "Reunião de revisão do projeto ARA às sextas de manhã",
+      "tags": [
+        "ara",
+        "reuniao"
+      ],
+      "importancia": 0.7,
+      "criado_dia": 85,
+      "ultimo_acesso_dia": 95,
+      "acessos": 4,
+      "arquivada": false
+    },
+    {
+      "id": "m06",
+      "texto": "Promoção de fones bluetooth vista numa loja qualquer",
+      "tags": [
+        "compras"
+      ],
+      "importancia": 0.1,
+      "criado_dia": 5,
+      "ultimo_acesso_dia": 8,
+      "acessos": 1,
+      "arquivada": false
+    },
+    {
+      "id": "m07",
+      "texto": "Horário do ônibus para o centro anotado num papel",
+      "tags": [
+        "transporte"
+      ],
+      "importancia": 0.2,
+      "criado_dia": 20,
+      "ultimo_acesso_dia": 25,
+      "acessos": 2,
+      "arquivada": false
+    },
+    {
+      "id": "m08",
+      "texto": "Contrato de aluguel vence em dezembro e exige aviso prévio",
+      "tags": [
+        "casa",
+        "contrato"
+      ],
+      "importancia": 0.92,
+      "criado_dia": 0,
+      "ultimo_acesso_dia": 30,
+      "acessos": 3,
+      "arquivada": false
+    },
+    {
+      "id": "m09",
+      "texto": "Ideia solta: testar um tema azul no editor",
+      "tags": [
+        "ideias"
+      ],
+      "importancia": 0.15,
+      "criado_dia": 98,
+      "ultimo_acesso_dia": 99,
+      "acessos": 1,
+      "arquivada": false
+    },
+    {
+      "id": "m10",
+      "texto": "Receita de bolo de fubá da avó leva erva-doce e queijo",
+      "tags": [
+        "familia",
+        "receita"
+      ],
+      "importancia": 0.6,
+      "criado_dia": 60,
+      "ultimo_acesso_dia": 90,
+      "acessos": 6,
+      "arquivada": false
+    }
+  ]
+}
