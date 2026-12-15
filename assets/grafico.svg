@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="360" viewBox="0 0 820 360">
+<rect width="820" height="360" fill="#f7efdb"/>
+<rect x="14" y="14" width="792" height="332" fill="none" stroke="#8a5a2b" stroke-width="3"/>
+<text x="410" y="52" text-anchor="middle" font-family="Georgia, serif" font-size="24" fill="#4a2f16">ARA 910 — de onde vem o score</text>
+<text x="410" y="78" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#7a5a33">busca “café manhã” no dia lógico 100 · score = 0,55·relevância + 0,25·recência + 0,20·importância</text>
+<text x="198" y="140" text-anchor="end" font-family="Courier New, monospace" font-size="15" fill="#4a2f16">m01</text>
+<rect x="210.00" y="120" width="286.00" height="30" fill="#8a5a2b"/>
+<rect x="496.00" y="120" width="121.61" height="30" fill="#c9a227"/>
+<rect x="617.62" y="120" width="93.60" height="30" fill="#5d7a4a"/>
+<text x="721.22" y="140" font-family="Courier New, monospace" font-size="15" fill="#4a2f16">0.9639</text>
+<text x="198" y="202" text-anchor="end" font-family="Courier New, monospace" font-size="15" fill="#4a2f16">m02</text>
+<rect x="210.00" y="182" width="286.00" height="30" fill="#8a5a2b"/>
+<rect x="496.00" y="182" width="117.62" height="30" fill="#c9a227"/>
+<rect x="613.62" y="182" width="78.00" height="30" fill="#5d7a4a"/>
+<text x="701.62" y="202" font-family="Courier New, monospace" font-size="15" fill="#4a2f16">0.9262</text>
+<text x="198" y="264" text-anchor="end" font-family="Courier New, monospace" font-size="15" fill="#4a2f16">m05</text>
+<rect x="210.00" y="244" width="143.00" height="30" fill="#8a5a2b"/>
+<rect x="353.00" y="244" width="110.05" height="30" fill="#c9a227"/>
+<rect x="463.05" y="244" width="72.80" height="30" fill="#5d7a4a"/>
+<text x="545.85" y="264" font-family="Courier New, monospace" font-size="15" fill="#4a2f16">0.6266</text>
+<rect x="210" y="312" width="16" height="16" fill="#8a5a2b"/>
+<text x="232" y="325" font-family="Georgia, serif" font-size="13" fill="#4a2f16">relevância ×0,55</text>
+<rect x="400" y="312" width="16" height="16" fill="#c9a227"/>
+<text x="422" y="325" font-family="Georgia, serif" font-size="13" fill="#4a2f16">recência ×0,25</text>
+<rect x="590" y="312" width="16" height="16" fill="#5d7a4a"/>
+<text x="612" y="325" font-family="Georgia, serif" font-size="13" fill="#4a2f16">importância ×0,20</text>
+</svg>
